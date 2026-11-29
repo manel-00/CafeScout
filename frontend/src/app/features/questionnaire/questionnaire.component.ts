@@ -1,6 +1,7 @@
 import { Component, computed, inject } from '@angular/core';
 import { Router } from '@angular/router';
 
+import { optionLabel } from '../../core/data/questions.data';
 import type { IconName } from '../../shared/icon/icon.component';
 import { CoffeeShopService } from '../../core/services/coffee-shop.service';
 import { QuestionnaireService } from '../../core/services/questionnaire.service';
@@ -70,6 +71,18 @@ export class QuestionnaireComponent {
     if (!this.questionnaire.isComplete()) {
       return;
     }
+    const answers = this.questionnaire.answers();
+    console.log(
+      'Questions and chosen answers:',
+      this.questionnaire.questions.map((question) => {
+        const answer = answers[question.id];
+        const values = Array.isArray(answer) ? answer : answer ? [answer] : [];
+        return {
+          question: question.title,
+          answers: values.map((value) => optionLabel(question.id, value)),
+        };
+      }),
+    );
     this.coffeeShops.pickRandom();
     void this.router.navigate(['/result']);
   }

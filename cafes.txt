@@ -1,0 +1,199 @@
+{
+  "nearbyCafes": {
+    "userLocation": {
+      "latitude": 35.673282183020596,
+      "longitude": 10.101440931245769
+    },
+    "places": [
+      {
+        "displayName": {
+          "text": "CAFE ZMEN"
+        },
+        "rating": 3.9,
+        "userRatingCount": 12,
+        "location": {
+          "latitude": 35.673399,
+          "longitude": 10.1015471
+        },
+        "primaryType": "coffee_shop",
+        "types": [
+          "coffee_shop",
+          "cafe",
+          "food_store",
+          "food",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "businessStatus": "OPERATIONAL",
+        "servesCoffee": true
+      },
+      {
+        "displayName": {
+          "text": "Black Magic Cafè"
+        },
+        "rating": 4.0,
+        "userRatingCount": 3,
+        "location": {
+          "latitude": 35.6733674,
+          "longitude": 10.1020177
+        },
+        "primaryType": "cafe",
+        "types": [
+          "cafe",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "businessStatus": "OPERATIONAL",
+        "servesCoffee": true
+      },
+      {
+        "displayName": {
+          "text": "el clasico"
+        },
+        "rating": 4.8,
+        "userRatingCount": 4,
+        "location": {
+          "latitude": 35.6728081,
+          "longitude": 10.1012441
+        },
+        "primaryType": "cafe",
+        "types": [
+          "cafe",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "businessStatus": "OPERATIONAL",
+        "servesCoffee": true
+      },
+      {
+        "displayName": {
+          "text": "Fratello Café"
+        },
+        "rating": 4.6,
+        "userRatingCount": 20,
+        "location": {
+          "latitude": 35.6726728,
+          "longitude": 10.101927
+        },
+        "primaryType": "cafe",
+        "types": [
+          "cafe",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "businessStatus": "OPERATIONAL",
+        "servesCoffee": true
+      },
+      {
+        "displayName": {
+          "text": "Café Amor"
+        },
+        "rating": 4.3,
+        "userRatingCount": 9,
+        "location": {
+          "latitude": 35.6725763,
+          "longitude": 10.1018238
+        },
+        "primaryType": "coffee_shop",
+        "types": [
+          "coffee_shop",
+          "cafe",
+          "food_store",
+          "food",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "businessStatus": "OPERATIONAL",
+        "servesCoffee": true
+      },
+      {
+        "displayName": {
+          "text": "Cafe Taktak"
+        },
+        "rating": 4.8,
+        "userRatingCount": 34,
+        "location": {
+          "latitude": 35.6739471,
+          "longitude": 10.1009856
+        },
+        "primaryType": "cafe",
+        "types": [
+          "cafe",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "businessStatus": "OPERATIONAL",
+        "servesCoffee": true
+      },
+      {
+        "displayName": {
+          "text": "Café Damas"
+        },
+        "location": {
+          "latitude": 35.6740061,
+          "longitude": 10.1009802
+        },
+        "primaryType": "coffee_shop",
+        "types": [
+          "coffee_shop",
+          "cafe",
+          "food_store",
+          "food",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "businessStatus": "OPERATIONAL",
+        "servesCoffee": true
+      }
+    ]
+  },
+  "questionsAndAnswers": [
+    {
+      "question": "What brings you to a café today?",
+      "answers": ["Just grabbing a coffee"]
+    },
+    {
+      "question": "How are you feeling right now?",
+      "answers": ["Adventurous"]
+    },
+    {
+      "question": "What kind of room feels right?",
+      "answers": ["Aesthetic & photogenic"]
+    },
+    {
+      "question": "What can't you do without?",
+      "answers": ["Something to eat"]
+    },
+    {
+      "question": "What's usually in your cup?",
+      "answers": ["Matcha & green things"]
+    },
+    {
+      "question": "What feels reasonable for a coffee?",
+      "answers": ["I'm flexible"]
+    },
+    {
+      "question": "How far are you willing to wander?",
+      "answers": ["As far as it takes"]
+    },
+    {
+      "question": "Where would you rather sit?",
+      "answers": ["No preference"]
+    },
+    {
+      "question": "If you could only have one thing…",
+      "answers": ["Affordable prices"]
+    },
+    {
+      "question": "Any extras that would win you over?",
+      "answers": ["Open late"]
+    }
+  ]
+}
